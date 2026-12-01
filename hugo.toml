@@ -14,7 +14,7 @@ theme = "PaperMod"
 
 [params]
     env = "production"
-    description = "Yashaswini Shivathaya is a software and systems engineer working across AI, GPU computing, and telemetry."
+    description = "Personal essays and poetry by Yashaswini Shivathaya on observation, grief, philosophy, and thought."
     author = "Yashaswini Shivathaya"
     defaultTheme = "light"
     disableThemeToggle = false
@@ -22,47 +22,46 @@ theme = "PaperMod"
     [params.profileMode]
         enabled = true
         title = "Yashaswini Shivathaya"
-        subtitle = "Building AI, GPU-computing, and telemetry systems at Dell Technologies. Inventor on 4 USPTO-authorized patents."
+        subtitle = "Personal essays and poetry on observation, grief, philosophy, and the ways people think."
 
     [params.label]
         text = "Yashaswini Shivathaya"
 
     [[params.profileMode.buttons]]
-        name = "Selected Projects"
-        url = "/projects/"
+        name = "Read My Writing"
+        url = "/strawberry/blog/"
 
-    [[params.profileMode.buttons]]
-        name = "Resume"
-        url = "/resume/"
-
-    [[params.socialIcons]]
-        name = "linkedin"
-        url = "https://linkedin.com/in/yashaswini-shivathaya"
-
-    [[params.socialIcons]]
-        name = "github"
-        url = "https://github.com/y-ashaswini"
-
-    [[params.socialIcons]]
-        name = "email"
-        url = "mailto:yashaswinishivathaya@gmail.com"
-
-[[menu.main]]
+[[menu.professional]]
     name = "Projects"
     url = "/projects/"
     weight = 10
 
-[[menu.main]]
+[[menu.professional]]
     name = "Experience"
     url = "/resume/#professional-experience"
     weight = 20
 
-[[menu.main]]
+[[menu.professional]]
     name = "Resume"
     url = "/resume/"
     weight = 30
 
-[[menu.main]]
+[[menu.home]]
     name = "Writing"
     url = "/strawberry/blog/"
-    weight = 40
+    weight = 10
+
+[[menu.resume]]
+    name = "Home"
+    url = "/"
+    weight = 10
+
+[[menu.resume]]
+    name = "Writing"
+    url = "/strawberry/blog/"
+    weight = 20
+
+[[menu.writing]]
+    name = "Archive"
+    url = "/strawberry/blog/"
+    weight = 10

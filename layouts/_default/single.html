@@ -56,9 +56,11 @@
     {{- partial "share_icons.html" . -}}
     {{- end }}
   </footer>
-  <div style="margin-top: 40px; font-family: monospace; font-size: 0.8rem;">
-    <a href="/strawberry/blog/">Archive</a>
+  {{- if eq .Section "blog" }}
+  <div class="section-archive-link">
+    <a href="{{ "/strawberry/blog/" | relURL }}">Archive</a>
   </div>
+  {{- end }}
   {{- if (ne .Params.comments false) -}}
       {{- partial "comments.html" . -}}
   {{- end -}}

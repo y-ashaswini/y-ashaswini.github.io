@@ -11,7 +11,7 @@ comments: false
 
 **Software & Systems Engineer** · Bengaluru, India
 
-**Profiles:** [LinkedIn](https://linkedin.com/in/yashaswini-shivathaya) | [Email](mailto:yashaswinishivathaya@gmail.com) | [Resume PDF](https://tinyurl.com/yashaswini-shivathaya) | [GitHub](https://github.com/y-ashaswini) | [Medium](https://medium.com/@evilgeniusprevails) | [LeetCode](https://leetcode.com/y-ashaswini/) | [Design Portfolio](https://tinyurl.com/yashaswini-design)
+**Profiles:** [LinkedIn](https://linkedin.com/in/yashaswini-shivathaya) | [Email](mailto:yashaswinishivathaya@gmail.com) | [Resume PDF](https://tinyurl.com/yashaswini-shivathaya) | [GitHub](https://github.com/y-ashaswini) | [Medium](https://medium.com/@evilgeniusprevails) | [LeetCode](https://leetcode.com/y-ashaswini/) | [Design Portfolio](https://tinyurl.com/yashaswini-design) | [Home](/) | [Writing](/strawberry/blog/)
 
 ---
 
