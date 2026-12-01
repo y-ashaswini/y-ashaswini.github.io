@@ -1,9 +1,23 @@
+:root {
+    --primary: #183153;
+    --secondary: #566579;
+    --tertiary: #e8edf3;
+    --content: #253247;
+    --border: #dce3eb;
+}
+
+.dark {
+    --primary: #d6e5fa;
+    --secondary: #a2b0c1;
+    --tertiary: #28374a;
+    --content: #d8e0ea;
+    --border: #354357;
+}
+
 .breadcrumbs {
-    font-family: 'Courier New', monospace;
-    font-size: 0.75rem; 
-    margin-bottom: 15px;
-    opacity: 0.5; 
-    text-transform: lowercase;
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+    opacity: 0.75;
 }
 
 .breadcrumbs a {
@@ -18,5 +32,63 @@
 
 .breadcrumbs .current-page {
     color: var(--primary);
-    font-weight: bold;
+    font-weight: 600;
+}
+
+.profile .profile_inner {
+    gap: 1rem;
+}
+
+.profile .profile_inner h1 {
+    letter-spacing: -0.035em;
+}
+
+.profile .profile_inner span {
+    max-width: 38rem;
+    line-height: 1.7;
+}
+
+.profile .buttons li a {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-weight: 600;
+    padding: 0.7rem 1.2rem;
+    transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.profile .buttons li:first-child a {
+    background: var(--primary);
+    color: var(--theme);
+}
+
+.profile .buttons li a:hover {
+    border-color: var(--primary);
+    transform: translateY(-1px);
+}
+
+.post-content {
+    line-height: 1.75;
+}
+
+.post-content h2,
+.post-content h3 {
+    letter-spacing: -0.02em;
+}
+
+.post-content h2 {
+    margin-top: 2.5rem;
+}
+
+.post-content h3 {
+    margin-top: 1.8rem;
+}
+
+@media (max-width: 600px) {
+    .profile .profile_inner h1 {
+        font-size: 2.1rem;
+    }
+
+    .profile .buttons {
+        gap: 0.6rem;
+    }
 }

@@ -1,6 +1,6 @@
 baseURL = 'https://y-ashaswini.github.io/'
 locale = 'en-us'
-title = 'Dynamic Equillibrium'
+title = 'Yashaswini Shivathaya'
 theme = "PaperMod"
 
 [markup]
@@ -14,16 +14,55 @@ theme = "PaperMod"
 
 [params]
     env = "production"
-    defaultTheme = "dark" 
+    description = "Yashaswini Shivathaya is a software and systems engineer working across AI, GPU computing, and telemetry."
+    author = "Yashaswini Shivathaya"
+    defaultTheme = "light"
     disableThemeToggle = false
     # PaperMod Profile Mode
     [params.profileMode]
         enabled = true
         title = "Yashaswini Shivathaya"
-        subtitle = "yashaswinishivathaya@gmail.com"
+        subtitle = "Building AI, GPU-computing, and telemetry systems at Dell Technologies. Inventor on 4 USPTO-authorized patents."
 
     [params.label]
-        text = "Dynamic Equillibrium"
+        text = "Yashaswini Shivathaya"
 
+    [[params.profileMode.buttons]]
+        name = "Selected Projects"
+        url = "/projects/"
 
-    
+    [[params.profileMode.buttons]]
+        name = "Resume"
+        url = "/resume/"
+
+    [[params.socialIcons]]
+        name = "linkedin"
+        url = "https://linkedin.com/in/yashaswini-shivathaya"
+
+    [[params.socialIcons]]
+        name = "github"
+        url = "https://github.com/y-ashaswini"
+
+    [[params.socialIcons]]
+        name = "email"
+        url = "mailto:yashaswinishivathaya@gmail.com"
+
+[[menu.main]]
+    name = "Projects"
+    url = "/projects/"
+    weight = 10
+
+[[menu.main]]
+    name = "Experience"
+    url = "/resume/#professional-experience"
+    weight = 20
+
+[[menu.main]]
+    name = "Resume"
+    url = "/resume/"
+    weight = 30
+
+[[menu.main]]
+    name = "Writing"
+    url = "/strawberry/blog/"
+    weight = 40

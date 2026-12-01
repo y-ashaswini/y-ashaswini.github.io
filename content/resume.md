@@ -1,43 +1,29 @@
 ---
 title: "Resume"
-url: "/kronos/resume/"
+url: "/resume/"
+aliases:
+  - "/kronos/resume/"
 layout: "single"
 comments: false
 ---
 
 # Yashaswini Shivathaya
 
-**Software & Systems Engineer** · Bengaluru, India · +91 9108812810 / +971 566079192
+**Software & Systems Engineer** · Bengaluru, India
 
-**Contact & Profiles:** [Email](mailto:yashaswinishivathaya@gmail.com) | [Resume PDF](https://tinyurl.com/yashaswini-shivathaya) | [GitHub](https://github.com/y-ashaswini) | [LinkedIn](https://linkedin.com/in/yashaswini-shivathaya) | [Medium](https://medium.com/@evilgeniusprevails) | [LeetCode](https://leetcode.com/y-ashaswini/) | [Design Portfolio](https://tinyurl.com/yashaswini-design)
+**Profiles:** [LinkedIn](https://linkedin.com/in/yashaswini-shivathaya) | [Email](mailto:yashaswinishivathaya@gmail.com) | [Resume PDF](https://tinyurl.com/yashaswini-shivathaya) | [GitHub](https://github.com/y-ashaswini) | [Medium](https://medium.com/@evilgeniusprevails) | [LeetCode](https://leetcode.com/y-ashaswini/) | [Design Portfolio](https://tinyurl.com/yashaswini-design)
 
 ---
 
 ## Bio
 
-I am a Computer Science and Systems Engineer with experience across large-scale enterprise engineering teams, fast-moving startups, and deep-tech independent systems research. I hold **4 USPTO-authorized patents** (with PoC and patent work selected for implementation by a technical panel featuring researchers from **Volvo, Mercedes, and Tesla**) and build intelligent systems, GPU compute primitives, telemetry architectures, developer tools, and customer-facing products.
+Software and systems engineer at Dell Technologies working across production diagnostics, applied AI, GPU computing, and telemetry. I have authored **4 USPTO-authorized patents** and build systems from low-level CUDA kernels through distributed services and customer-facing products.
 
-My work spans low-level CUDA/CUTLASS kernel engineering, heterogeneous multi-GPU execution, distributed telemetry and diagnostics pipelines, applied Agentic AI systems, autonomous robotics, and full-stack web platforms. I am comfortable operating across the entire stack and focus on understanding systems in depth, end-to-end, from hardware-level execution and architecture to measurable user impact.
-
-I am execution-driven, deeply curious about complex technical problems, and focused on engineering reliable systems that scale over the long term. Alongside hands-on engineering, I am a crisp communicator who thrives in high-functioning, tight-deadline collaborative environments and enjoys technical panels, architecture discussions, and mentoring fellow engineers.
-
-I live for the **impact!**
+My work includes CUDA/CUTLASS kernel engineering, heterogeneous multi-GPU execution, telemetry and diagnostics pipelines, agentic AI tooling, and autonomous robotics. I focus on reliable engineering and measurable outcomes, from hardware-level execution to production systems.
 
 ---
 
-## Technical Arsenal
-
-- **Languages:** C++ (C++17), Python, C#, Java, Go, JavaScript/TypeScript, SQL, PHP, Bash
-- **GPU Compute, Kernels & Low-Level Performance:** CUDA (12.6, Ada SM89), cuBLAS, CUTLASS (v3.8.0), SYCL / IntelLLVM, Fused Kernels, Custom SGEMM, Packed INT4 Group-Scaled Weight GEMM, Causal FP16/BF16 Online-Softmax Attention, Heterogeneous Multi-GPU Scheduling, Dual-Stream Execution, Pinned Memory Staging, CUDA Event Synchronization, Nsight Compute Profiling, CMake, Ninja, CTest
-- **AI, ML & Predictive Modeling:** Agentic AI Tooling, Energy-Proportional LLM Serving, PyTorch, Reinforcement Learning (DQN), Custom Autograd Engines, Matrix Factorization & Online SGD, LoRA vs. Soft Prompting, Vector Embeddings, Computer Vision (YOLOv8), Image Noise Modeling & Classification, Predictive Battery Wearout & Thermal Stress Modeling
-- **Systems, Telemetry & Architecture:** End-to-End Telemetry Pipelines (Timed Collection, Diagnostics Analysis, Cloud Transmission, Client/App ID Scoping), System Design, Distributed Systems, Operating Systems, Computer Networking, Multi-Device Acoustic Signal Diagnostics (Master/Client, P2P, Wireless Algorithms)
-- **Cloud, Databases & DevOps:** AWS ([Solutions Architect – Associate](https://drive.google.com/file/d/1N_JqkHPl32bDWAhZD6m5c5SdjKozY4op/view?usp=drive_link), [Certified Cloud Practitioner](https://drive.google.com/file/d/1hrCTReKagkqBz-K2boA1DO8cicMdCXgq/view?usp=sharing)), PostgreSQL, MySQL, Google Firebase, Supabase, DBeaver, Git, Linux / WSL2
-- **Robotics, Control & Embedded:** ROS (Noetic) / ROS 2 (Humble), Gazebo, RViz, Autonomous Navigation & Path Planning, Obstacle Avoidance, Sensor Fusion, Lagrangian Mechanics Control, Embedded Linux / Ubuntu, Arduino
-- **Application & Web Frameworks:** .NET, WPF, Spring, Spring Boot, React.js, Next.js, GraphQL, Flask, Tailwind CSS
-
----
-
-## Professional Impact
+## Professional Experience
 
 ### Dell Technologies | Software Engineer (System Architecture, Telemetry, Diagnostics & Applied AI)
 
@@ -79,9 +65,9 @@ I live for the **impact!**
 
 ---
 
-## Key Projects
+## Selected Projects
 
-I enjoy implementing complex systems from the ground up, minimizing black-box abstractions at first, to gain a deep, first-principles understanding of hardware, memory, mathematics, and distributed execution underneath.
+Selected work spanning GPU computing, distributed execution, machine learning, robotics, and customer-facing products.
 
 ### Block-Scaled Attention & Group-Scaled INT4 GEMM (CUDA / CUTLASS) | *C++17, CUDA 12.6, CUTLASS v3.8.0, CMake, Ninja, CTest*
 
@@ -122,3 +108,14 @@ I enjoy implementing complex systems from the ground up, minimizing black-box ab
 ### Customized Moodle Learning Platform (MysticLabs) | *PHP, DBeaver, Google Firebase, React.js*
 
 - Built a secure user authentication system synchronizing user state between the web frontend and Google Firebase, alongside a customized Moodle deployment backed by PHP and DBeaver.
+
+---
+
+## Technical Skills
+
+- **Languages:** C++ (C++17), Python, C#, Java, Go, JavaScript/TypeScript, SQL, PHP, Bash
+- **GPU Compute & Performance:** CUDA, cuBLAS, CUTLASS, SYCL / IntelLLVM, fused kernels, custom SGEMM, quantized GEMM, causal attention, heterogeneous multi-GPU scheduling, Nsight Compute, CMake, Ninja, CTest
+- **AI & Machine Learning:** Agentic AI tooling, PyTorch, reinforcement learning (DQN), custom autograd, matrix factorization, online SGD, LoRA, soft prompting, vector embeddings, YOLOv8, predictive battery wearout modeling
+- **Systems & Telemetry:** Distributed systems, system design, operating systems, networking, end-to-end telemetry pipelines, diagnostics, multi-device acoustic signal analysis
+- **Cloud & Databases:** AWS (Solutions Architect – Associate, Cloud Practitioner), PostgreSQL, MySQL, Firebase, Supabase, Git, Linux / WSL2
+- **Robotics & Applications:** ROS / ROS 2, Gazebo, RViz, autonomous navigation, sensor fusion, embedded Linux, .NET, WPF, Spring, React, Next.js, GraphQL, Flask
