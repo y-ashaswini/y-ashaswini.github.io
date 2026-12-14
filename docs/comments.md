@@ -12,8 +12,8 @@ The root `staticman.yml` limits accepted fields to comment text and enables mode
 
 In the repository's **Settings > Secrets and variables > Actions > Variables**, add:
 
-- `STATICMAN_API_URL`: the public origin of the self-hosted Staticman instance, for example `https://staticman.example.com` (no trailing slash or `/v3/...` path).
+- `STATICMAN_API_URL`: the public origin of the self-hosted Staticman instance, for example `https://staticman.example.com` (no trailing slash or API path).
 
-The Pages build passes this value into Hugo. Until configured, the site displays a setup notice instead of a non-working form. The anonymous comment form and list appear on each blog post and on the `/strawberry/blog/` archive. Article comments are stored under `data/comments/<content-filename>/`; the archive uses `data/comments/blog/`.
+The Pages build passes this value into Hugo. The form uses Staticman's v2 entry endpoint, which authenticates repository writes with the server's `GITHUB_TOKEN` while keeping the commenter anonymous. Until the endpoint is configured, the site displays a setup notice instead of a non-working form. The anonymous comment form and list appear on each blog post and on the `/strawberry/blog/` archive. Article comments are stored under `data/comments/<content-filename>/`; the archive uses `data/comments/blog/`.
 
 Staticman moderation and hosting availability still apply; "no limits" here means the site does not impose a per-thread comment-count cap.

@@ -42,7 +42,7 @@
   {{- end -}}
 
   {{- if $endpoint -}}
-  <form class="comments-form" method="POST" action="{{ $endpoint }}/v3/entry/github/y-ashaswini/y-ashaswini.github.io/main/comments">
+  <form class="comments-form" method="POST" action="{{ $endpoint }}/v2/entry/y-ashaswini/y-ashaswini.github.io/main/comments">
     <input type="hidden" name="options[slug]" value="{{ $slug }}">
     <input type="hidden" name="options[redirect]" value="{{ $page.Permalink }}#comments">
     <label for="comment-message-{{ $slug }}">Leave an anonymous comment</label>
