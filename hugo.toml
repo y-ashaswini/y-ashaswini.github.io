@@ -18,6 +18,8 @@ theme = "PaperMod"
     author = "Yashaswini Shivathaya"
     defaultTheme = "light"
     disableThemeToggle = false
+    [params.staticman]
+        endpoint = ""
     # PaperMod Profile Mode
     [params.profileMode]
         enabled = true

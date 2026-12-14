@@ -61,8 +61,8 @@
     <a href="{{ "/strawberry/blog/" | relURL }}">Archive</a>
   </div>
   {{- end }}
-  {{- if (ne .Params.comments false) -}}
-      {{- partial "comments.html" . -}}
+  {{- if or (eq .Section "blog") (ne .Params.comments false) -}}
+      {{- partial "comments.html" (dict "page" . "slug" .File.ContentBaseName) -}}
   {{- end -}}
 </article>
 

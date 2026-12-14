@@ -1,0 +1,16 @@
+comments:
+  allowedFields:
+    - message
+  branch: main
+  commitMessage: "New anonymous comment"
+  filename: "{@timestamp}"
+  format: yaml
+  moderation: true
+  path: "data/comments/{options.slug}"
+  requiredFields:
+    - message
+  generatedFields:
+    date:
+      type: date
+      options:
+        format: iso8601
