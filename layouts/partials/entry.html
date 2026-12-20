@@ -1,0 +1,11 @@
+{{- /* One row in a writing list. Context: a blog page. */ -}}
+<li class="entry">
+  <a href="{{ .RelPermalink }}">
+    <time class="entry__date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 02" }}</time>
+    <div>
+      <h3 class="entry__title">{{ .Title }}</h3>
+      <p class="entry__excerpt">{{ .Summary | plainify | htmlUnescape | truncate 170 }}</p>
+    </div>
+    <span class="entry__time">{{ .ReadingTime }} min {{ partial "icon.html" "arrow-right" }}</span>
+  </a>
+</li>

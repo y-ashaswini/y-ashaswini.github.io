@@ -2,6 +2,8 @@ baseURL = 'https://y-ashaswini.github.io/'
 locale = 'en-us'
 title = 'Yashaswini Shivathaya'
 theme = "PaperMod"
+# Tags and categories are unused; skip their empty pages.
+disableKinds = ["taxonomy", "term"]
 
 [markup]
   [markup.goldmark]
@@ -12,26 +14,15 @@ theme = "PaperMod"
 [permalinks]
     blog = "/strawberry/blog/:title/"
 
+# Layouts, CSS and JS live in this repo (layouts/, assets/). PaperMod stays only
+# as a fallback for built-in outputs such as RSS and robots.txt.
 [params]
     env = "production"
     description = "Personal essays and poetry by Yashaswini Shivathaya on observation, grief, philosophy, and thought."
     author = "Yashaswini Shivathaya"
-    defaultTheme = "light"
-    disableThemeToggle = false
+    homeSubtitle = "Personal essays and poetry on observation, grief, philosophy, and the ways people think."
     [params.staticman]
         endpoint = ""
-    # PaperMod Profile Mode
-    [params.profileMode]
-        enabled = true
-        title = "Yashaswini Shivathaya"
-        subtitle = "Personal essays and poetry on observation, grief, philosophy, and the ways people think."
-
-    [params.label]
-        text = "Yashaswini Shivathaya"
-
-    [[params.profileMode.buttons]]
-        name = "Read My Writing"
-        url = "/strawberry/blog/"
 
 [[menu.professional]]
     name = "Projects"

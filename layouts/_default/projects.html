@@ -1,0 +1,90 @@
+{{- define "main" }}
+{{- $r := hugo.Data.resume -}}
+{{- $layerNames := dict -}}
+{{- range $r.layers }}{{ $layerNames = merge $layerNames (dict .id .name) }}{{ end -}}
+{{- $projects := sort $r.projects "weight" -}}
+{{- $featured := where $projects "featured" true -}}
+{{- $rest := where $projects "featured" "!=" true -}}
+
+<div class="page">
+  <div class="container container--wide">
+    {{- partial "breadcrumbs.html" . }}
+    <h1 class="page-title">Selected <span class="accent">work</span>.</h1>
+    <p class="page-lede">{{ .Description }}</p>
+    {{- partial "wave.html" . }}
+
+    <div class="filters" data-filters role="group" aria-label="Filter projects by layer">
+      <button class="filter" type="button" data-filter="all" aria-pressed="true">All<span class="filter__count">{{ len $projects }}</span></button>
+      {{- range $r.layers }}
+      {{- $c := len (where $projects "layer" .id) }}
+      {{- if $c }}
+      <button class="filter" type="button" data-filter="{{ .id }}" aria-pressed="false">{{ .name }}<span class="filter__count">{{ $c }}</span></button>
+      {{- end }}
+      {{- end }}
+    </div>
+
+    <section class="section" style="margin-top: 40px" aria-label="Case studies">
+      <div class="case-list">
+        {{- range $i, $p := $featured }}
+        <article class="card case reveal" data-layer="{{ $p.layer }}">
+          <div class="case__main">
+            <div class="case__index"><b>{{ printf "%02d" (add $i 1) }}</b> / {{ index $layerNames $p.layer }}</div>
+            <h2 class="case__title">{{ $p.title }}</h2>
+            <p class="case__summary">{{ $p.summary | markdownify }}</p>
+            {{- with $p.details }}
+            <ul class="case__details">
+              {{- range . }}<li>{{ . | markdownify }}</li>{{ end }}
+            </ul>
+            {{- end }}
+          </div>
+          <aside class="case__side">
+            {{- with $p.metrics }}
+            <div>
+              <div class="case__side-label">Results</div>
+              <div class="metrics">
+                {{- range . }}
+                <div><div class="metric__value">{{ .value }}</div><div class="metric__label">{{ .label }}</div></div>
+                {{- end }}
+              </div>
+            </div>
+            {{- end }}
+            {{- with $p.stack }}
+            <div>
+              <div class="case__side-label">Stack</div>
+              <ul class="chip-list">{{ range . }}<li class="chip">{{ . }}</li>{{ end }}</ul>
+            </div>
+            {{- end }}
+            {{- with $p.link }}
+            <a class="btn" href="{{ . }}" target="_blank" rel="noopener">{{ $p.link_label | default "View source" }}{{ partial "icon.html" "arrow-up-right" }}</a>
+            {{- end }}
+          </aside>
+        </article>
+        {{- end }}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="more-title">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">More</div>
+          <h2 class="section-title" id="more-title">Also built.</h2>
+        </div>
+      </div>
+      <div class="grid-3">
+        {{- range $rest }}
+        {{- partial "project-card.html" (dict "p" . "layers" $layerNames "wide" false) }}
+        {{- end }}
+        <div class="lab reveal">
+          <div class="lab__bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <h3>More in the lab.</h3>
+          <p>Several more projects are being written up. They will land here soon.</p>
+        </div>
+      </div>
+    </section>
+
+    {{- with .Content }}
+    <div class="prose" style="margin-top: 72px; color: var(--muted)">{{ . }}</div>
+    {{- end }}
+  </div>
+</div>
+{{- end }}

@@ -1,0 +1,187 @@
+{{- define "main" }}
+{{- $r := hugo.Data.resume -}}
+{{- $layerNames := dict -}}
+{{- range $r.layers }}{{ $layerNames = merge $layerNames (dict .id .name) }}{{ end -}}
+{{- $projects := sort $r.projects "weight" -}}
+
+<div class="page">
+  <div class="container container--wide">
+    {{- partial "breadcrumbs.html" . }}
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <h1 class="hero__title" id="hero-title">Hey, I'm <span class="accent">{{ $r.first_name }}</span>.</h1>
+        <div class="hero__role">
+          <span><strong>{{ $r.role }}</strong> @ {{ $r.company }}</span>
+          <span>{{ $r.location }}</span>
+          <span class="status"><span class="status__dot" aria-hidden="true"></span>{{ $r.status }}</span>
+        </div>
+        <p class="hero__pitch">{{ $r.pitch | markdownify }}</p>
+        {{- partial "wave.html" . }}
+        <div class="btn-row">
+          <a class="btn btn--primary" href="{{ $r.links.resume_pdf }}" target="_blank" rel="noopener">{{ partial "icon.html" "file" }}Download resume</a>
+          <a class="btn" href="mailto:{{ $r.links.email }}">{{ partial "icon.html" "mail" }}Email me</a>
+          <a class="btn" href="{{ $r.links.github }}" target="_blank" rel="noopener">{{ partial "icon.html" "github" }}GitHub</a>
+        </div>
+      </div>
+
+      <div class="terminal" role="img" aria-label="A terminal summarising: software and systems engineer, 4 patents, INT4 GEMM in 0.0411 milliseconds, open to ambitious teams.">
+        <div class="terminal__bar"><span></span><span></span><span></span><span class="terminal__title">~/yashaswini — zsh</span></div>
+        <div class="terminal__body" aria-hidden="true">
+          <div class="terminal__line" style="--i:0"><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></div>
+          <div class="terminal__line t-out" style="--i:1">{{ lower $r.role }} @ {{ lower $r.company }}</div>
+          <div class="terminal__line" style="--i:2"><span class="t-prompt">$</span> <span class="t-cmd">cat focus.txt</span></div>
+          <div class="terminal__line t-out" style="--i:3">kernels → runtimes → telemetry → agentic ai</div>
+          <div class="terminal__line" style="--i:4"><span class="t-prompt">$</span> <span class="t-cmd">ls patents/ | wc -l</span></div>
+          <div class="terminal__line t-out" style="--i:5">4</div>
+          <div class="terminal__line" style="--i:6"><span class="t-prompt">$</span> <span class="t-cmd">./bench int4_gemm --m 512 --n 512 --k 512</span></div>
+          <div class="terminal__line" style="--i:7"><span class="t-hl">✓</span> <span class="t-out">0.0411 ms · rtx 4060 · cutlass 3.8</span></div>
+          <div class="terminal__line" style="--i:8"><span class="t-prompt">$</span> <span class="t-cmd">echo $STATUS</span></div>
+          <div class="terminal__line t-hl" style="--i:9">{{ lower $r.status }}</div>
+          <div class="terminal__line" style="--i:10"><span class="t-prompt">$</span> <span class="t-cursor"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Highlights">
+      {{- range $i, $s := $r.stats }}
+      <div class="card stat reveal" style="--d: {{ mul $i 80 }}ms">
+        <div class="stat__value">{{ $s.value }}{{ with $s.unit }}<small>{{ . }}</small>{{ end }}</div>
+        <div class="stat__label">{{ $s.label }}</div>
+      </div>
+      {{- end }}
+    </section>
+
+    <section class="section" id="capabilities" aria-labelledby="cap-title">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Capabilities</div>
+          <h2 class="section-title" id="cap-title">Silicon to product.</h2>
+          <p class="section-desc">Most engineers pick a layer. I work across the whole stack, and every layer below is backed by work I have shipped.</p>
+        </div>
+      </div>
+      {{- $n := len $r.layers }}
+      <ol class="stack" reversed>
+        {{- range $i, $l := collections.Reverse $r.layers }}
+        {{- $level := sub (sub $n 1) $i }}
+        {{- $count := len (where $projects "layer" $l.id) }}
+        <li class="card stack__layer reveal" style="--level: {{ $level }}; --d: {{ mul $i 70 }}ms">
+          <span class="stack__index">L{{ $level }}</span>
+          <span class="stack__name">{{ $l.name }}<small>{{ $l.hint }}</small></span>
+          <span class="stack__items">{{ $l.items }}</span>
+          <span class="stack__proof">{{ if $count }}<b>{{ $count }}</b> project{{ if ne $count 1 }}s{{ end }}{{ else }}in production{{ end }}</span>
+        </li>
+        {{- end }}
+      </ol>
+      <div class="stack-axis"><span>↑ closer to users</span><span>↓ closer to silicon</span></div>
+    </section>
+
+    <section class="section" id="professional-experience" aria-labelledby="exp-title">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Experience</div>
+          <h2 class="section-title" id="exp-title">Where I've shipped.</h2>
+        </div>
+        <a class="link" href="{{ $r.links.resume_pdf }}" target="_blank" rel="noopener">Full resume (PDF)</a>
+      </div>
+      <ol class="timeline">
+        {{- range $r.experience }}
+        <li class="job reveal{{ if .current }} job--current{{ end }}">
+          <span class="job__dot" aria-hidden="true"></span>
+          <div class="job__head">
+            <h3 class="job__role">{{ .role }}</h3>
+            <span class="job__dates">{{ .dates }}</span>
+          </div>
+          <div class="job__meta">
+            <span class="job__company">{{ .company }}</span>
+            {{- with .focus }}<span class="dot-sep" aria-hidden="true"></span><span>{{ . }}</span>{{ end }}
+            <span class="dot-sep" aria-hidden="true"></span><span>{{ .location }}</span>
+            {{- if .current }}<span class="badge-now">now</span>{{ end }}
+          </div>
+          <ul class="job__highlights">
+            {{- range .highlights }}
+            <li>{{ . | markdownify }}</li>
+            {{- end }}
+          </ul>
+          {{- with .tags }}
+          <ul class="chip-list">{{ range . }}<li class="chip">{{ . }}</li>{{ end }}</ul>
+          {{- end }}
+        </li>
+        {{- end }}
+      </ol>
+    </section>
+
+    <section class="section" id="patents" aria-labelledby="pat-title">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Patents</div>
+          <h2 class="section-title" id="pat-title">{{ len $r.patents.items }} USPTO patents, authorized.</h2>
+          <p class="section-desc">Ideas that turned into protected inventions, from LLM serving to battery health and audio networks.</p>
+        </div>
+      </div>
+      <div class="patents">
+        {{- range $i, $p := $r.patents.items }}
+        <article class="card patent reveal" style="--d: {{ mul (mod $i 2) 80 }}ms">
+          <div class="patent__top">
+            <span class="patent__seal">{{ partial "icon.html" "seal" }}US patent</span>
+            <span>authorized {{ $p.date }}</span>
+          </div>
+          <h3 class="patent__title">{{ $p.title }}</h3>
+          <p class="patent__desc">{{ $p.desc }}</p>
+          <ul class="chip-list">{{ range $p.tags }}<li class="chip">{{ . }}</li>{{ end }}</ul>
+        </article>
+        {{- end }}
+      </div>
+      {{- with $r.patents.note }}
+      <p class="note reveal">{{ partial "icon.html" "spark" }}<span>{{ . | markdownify }}</span></p>
+      {{- end }}
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="proj-title">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Projects</div>
+          <h2 class="section-title" id="proj-title">Things I've built.</h2>
+          <p class="section-desc">GPU kernels, distributed execution, machine learning, robotics and products people use.</p>
+        </div>
+      </div>
+      <div class="bento">
+        {{- range $projects }}
+        {{- partial "project-card.html" (dict "p" . "layers" $layerNames "wide" .featured) }}
+        {{- end }}
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Toolbox</div>
+          <h2 class="section-title" id="skills-title">Technical skills.</h2>
+        </div>
+      </div>
+      <div class="skills reveal">
+        {{- range $r.skills }}
+        <div class="skills__row">
+          <div class="skills__group">{{ .group }}<small>{{ .hint }}</small></div>
+          <ul class="chip-list">{{ range .items }}<li class="chip">{{ . }}</li>{{ end }}</ul>
+        </div>
+        {{- end }}
+      </div>
+    </section>
+
+    <section class="card cta reveal" aria-labelledby="cta-title">
+      <h2 id="cta-title">Let's build something <span class="accent">hard</span>.</h2>
+      <p>I do my best work where performance, reliability and product meet. If that is the problem you are hiring or investing for, I would love to talk.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="mailto:{{ $r.links.email }}">{{ partial "icon.html" "mail" }}{{ $r.links.email }}</a>
+        <a class="btn" href="{{ $r.links.linkedin }}" target="_blank" rel="noopener">{{ partial "icon.html" "linkedin" }}LinkedIn</a>
+      </div>
+      <div class="btn-row" style="margin-top: 1rem; gap: 1.5rem;">
+        <a class="link" href="{{ $r.links.medium }}" target="_blank" rel="noopener">Medium</a>
+        <a class="link" href="{{ $r.links.leetcode }}" target="_blank" rel="noopener">LeetCode</a>
+        <a class="link" href="{{ $r.links.design }}" target="_blank" rel="noopener">Design portfolio</a>
+      </div>
+    </section>
+  </div>
+</div>
+{{- end }}

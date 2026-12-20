@@ -1,0 +1,46 @@
+{{- define "main" }}
+<div class="progress" data-progress aria-hidden="true"></div>
+<article class="page writing">
+  <div class="container">
+    <header class="post__header">
+      {{- partial "breadcrumbs.html" . }}
+      <h1 class="post__title">{{ .Title }}</h1>
+      <div class="post__meta">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        <span class="dot-sep" aria-hidden="true"></span>
+        <span>{{ .ReadingTime }} min read</span>
+        <span class="dot-sep" aria-hidden="true"></span>
+        <span>{{ lang.FormatNumber 0 .WordCount }} words</span>
+      </div>
+      {{- partial "wave.html" . }}
+    </header>
+
+    <div class="prose prose--serif" data-article>
+      {{ .Content }}
+    </div>
+
+    <div class="post__end" aria-hidden="true">✶</div>
+
+    {{- if or .PrevInSection .NextInSection }}
+    <nav class="post-nav" aria-label="More writing">
+      {{- with .PrevInSection }}
+      <a class="card prev" href="{{ .RelPermalink }}">
+        <span class="post-nav__label">← older</span>
+        <span class="post-nav__title">{{ .Title }}</span>
+      </a>
+      {{- end }}
+      {{- with .NextInSection }}
+      <a class="card next" href="{{ .RelPermalink }}">
+        <span class="post-nav__label">newer →</span>
+        <span class="post-nav__title">{{ .Title }}</span>
+      </a>
+      {{- end }}
+    </nav>
+    {{- end }}
+
+    <a class="back-link" href="{{ "/strawberry/blog/" | relURL }}">{{ partial "icon.html" "arrow-left" }}All writing</a>
+
+    {{- partial "comments.html" (dict "page" . "slug" .File.ContentBaseName) }}
+  </div>
+</article>
+{{- end }}

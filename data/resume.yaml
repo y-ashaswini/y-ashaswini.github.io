@@ -1,0 +1,236 @@
+# Single source of truth for /resume/ and /projects/.
+# Text fields accept Markdown. In highlights, **bold** is a lead-in and *italic* marks a metric.
+#
+# To add a project: append an entry under `projects`.
+#   layer     -> one of the ids under `layers` (drives the filter chips and colour tag)
+#   featured  -> true to show as a large case study on /projects/ and a wide card on /resume/
+#   weight    -> lower numbers come first
+
+name: Yashaswini Shivathaya
+first_name: Yashaswini
+role: Software & Systems Engineer
+company: Dell Technologies
+location: Bengaluru, India
+status: Open to ambitious teams
+
+pitch: >-
+  I build systems from the silicon up: **CUDA kernels, multi-GPU runtimes, telemetry pipelines
+  and agentic AI**, then carry them all the way to production. 4 USPTO patents, and agentic AI
+  work that contributed to a 30%+ jump in departmental profitability.
+
+links:
+  github: https://github.com/y-ashaswini
+  linkedin: https://linkedin.com/in/yashaswini-shivathaya
+  email: yashaswinishivathaya@gmail.com
+  resume_pdf: https://tinyurl.com/yashaswini-shivathaya
+  medium: https://medium.com/@evilgeniusprevails
+  leetcode: https://leetcode.com/y-ashaswini/
+  design: https://tinyurl.com/yashaswini-design
+
+stats:
+  - value: "4"
+    label: USPTO patents authorized, across LLM serving, batteries and audio networks
+  - value: "30%+"
+    label: departmental profitability surge in FY26 that my agentic AI work fed into
+  - value: "0.041"
+    unit: ms
+    label: INT4 dequant + 512³ GEMM on a single RTX 4060
+  - value: "20+"
+    label: engineers mentored one-on-one
+
+# The capability stack, bottom (silicon) to top (product).
+layers:
+  - id: kernels
+    name: Kernels
+    hint: the metal
+    items: CUDA · CUTLASS · Tensor Cores · INT4 quantization · online-softmax attention · Nsight Compute
+  - id: runtimes
+    name: Runtimes
+    hint: scheduling compute
+    items: Heterogeneous multi-GPU execution · CUDA streams & events · SYCL · cuBLAS · calibration-driven scheduling
+  - id: systems
+    name: Systems
+    hint: making it observable
+    items: End-to-end telemetry · diagnostics · distributed services · networking · robotics (ROS)
+  - id: intelligence
+    name: Intelligence
+    hint: models that act
+    items: Agentic AI tooling · energy-proportional LLM serving · embeddings · RL · predictive wearout models
+  - id: product
+    name: Product
+    hint: in users' hands
+    items: Dell SupportAssist diagnostics · customer-facing services · full-stack web platforms
+
+experience:
+  - company: Dell Technologies
+    role: Software Engineer
+    focus: System Architecture, Telemetry, Diagnostics & Applied AI
+    dates: Feb 2025 – Present
+    location: Bengaluru, India
+    current: true
+    highlights:
+      - "**Agentic AI, from scratch.** 1 of 3 core developers, alongside 5 principal architects, who built the entire Agentic AI tooling codebase for Dell Peripherals & Diagnostics, contributing to a *30%+ surge in departmental profitability* in FY26."
+      - "**Customer-facing telemetry, end to end.** Architected and shipped telemetry services from design to production: scheduled collection, diagnostic analysis and cloud transmission scoped per client and application ID."
+      - "**Proactive battery diagnostics.** Co-built (1 of 2 developers) user-facing battery temperature monitoring in Dell SupportAssist, raising early detection of impending battery failures by *25%+*."
+      - "**4 USPTO patents.** Energy-proportional LLM serving, multifactor battery wearout prediction and multi-device acoustic coupling. PoC work selected for implementation by a panel including researchers from *Volvo, Mercedes and Tesla*."
+      - "**Mentorship.** Panelist and speaker for incoming engineers; ongoing 1-on-1 mentor to *20+ junior engineers*."
+    tags: [Agentic AI, Telemetry, Diagnostics, System architecture, Applied AI]
+
+  - company: Amazon
+    role: Software Engineering Intern
+    dates: May 2024 – Jul 2024
+    location: Chennai, India
+    highlights:
+      - "**Pipeline unblocking & dependency hardening.** Unblocked customer-facing service pipelines and migrated critical production dependencies to secure versions, improving customer interaction metrics by *40%*."
+      - "**Security rollouts.** Coordinated across development and security engineering to land critical OS patch rollouts on schedule with *zero service disruption*."
+    tags: [Java, Spring Boot, Git]
+
+  - company: Samsung PRISM
+    role: Research Intern, LLMs & Embeddings
+    dates: Dec 2023 – Dec 2024
+    location: Remote
+    highlights:
+      - "**Parameter-efficient fine-tuning.** Studied text-generation behaviour and embedding geometry, and produced a rigorous comparative analysis of *LoRA vs. Soft Prompts*. ([source](https://github.com/y-ashaswini/notebooks))"
+    tags: [Python, LLMs, PEFT, Embeddings]
+
+patents:
+  note: "Another PoC, still in process, has been **selected for implementation** by a technical panel including researchers from Volvo, Mercedes and Tesla."
+  items:
+    - title: Battery Monthly Wearout Framework with Weighted Multifactor Stress Model and Adaptive Alert Mitigation and Remediation
+      date: Oct 2026
+      desc: Models longitudinal battery degradation with a weighted multifactor stress formulation, paired with adaptive remediation and alert-mitigation policies.
+      tags: [Batteries, Predictive models]
+    - title: System and Method for Battery Wearout, Trend Detection and Prediction
+      date: Oct 2026
+      desc: Predictive trend analysis and early wearout detection across telemetry-monitored battery fleets.
+      tags: [Telemetry, Forecasting]
+    - title: Capability-Gated Execution of Serving Energy-Proportional Large Language Models
+      date: Apr 2026
+      desc: Energy-proportional LLM inference by dynamically gating serving workloads on hardware and system capability profiles.
+      tags: [LLM serving, Energy]
+    - title: Method for Diagnosing Acoustic Coupling and Howling Sources in Multi-Device Audio Networks
+      date: Nov 2025
+      desc: Diagnoses and mitigates acoustic feedback ("howling") across networked multi-device setups, spanning master/client and P2P topologies.
+      tags: [Signal processing, Networking]
+
+projects:
+  - title: Block-Scaled Attention & Group-Scaled INT4 GEMM
+    layer: kernels
+    featured: true
+    weight: 10
+    summary: Hand-built CUDA/CUTLASS kernels for packed INT4 weight GEMM and FP16/BF16 causal attention with numerically stable online softmax, validated against CPU references.
+    metrics:
+      - value: 0.0411 ms
+        label: INT4 dequant + 512³ GEMM
+      - value: 1.229 ms
+        label: 1×8×256×64 causal attention
+    details:
+      - "`quantized_gemm_fp16`: signed INT4 weights packed two per byte with FP32 per-group scales, unpacked into caller-managed FP16 scratch, then dispatched to CUTLASS 3.8 Tensor Core GEMMs with FP32 accumulation. Odd `N` and `K`/group tails handled explicitly."
+      - "`causal_attention_fp16` / `bf16`: single-query streaming attention over `[batch, heads, seq, head_dim]` (head_dim ≤ 256) with FP32 online-softmax state and strict causal masking."
+      - "Parity-tested in CTest; latency isolated from transfers with warmups and CUDA events on an RTX 4060 (Ada, SM89)."
+    stack: [C++17, CUDA 12.6, CUTLASS 3.8, CMake, CTest]
+    link: https://github.com/y-ashaswini
+    link_label: Source & GPU work
+
+  - title: Heterogeneous Multi-GPU MLP Execution Engine
+    layer: runtimes
+    featured: true
+    weight: 20
+    summary: A linear-layer engine that splits work across NVIDIA (cuBLAS) and Intel (SYCL) GPUs, and only uses the second device when it measurably wins.
+    metrics:
+      - value: 2 vendors
+        label: CUDA + SYCL, no shared pointers
+      - value: "≥ 3%"
+        label: speed-up gate before going heterogeneous
+    details:
+      - "`PipelineRunner`: each backend owns its allocations and queues; disjoint row chunks are staged safely through host memory."
+      - "Dual-stream CUDA pipelining with pinned buffers, separate cuBLAS handles and event dependencies on shared weights and bias."
+      - "Calibration measures per-backend rows/second, then schedules proportionally and reports splits, elapsed time and bytes staged."
+    stack: [C++17, CUDA, cuBLAS, SYCL, IntelLLVM, CMake]
+    link: https://github.com/y-ashaswini
+    link_label: Source & systems work
+
+  - title: Real-Time Adaptive Recommendation Engine
+    layer: intelligence
+    featured: true
+    weight: 30
+    summary: Zero-dependency online recommender using incremental matrix factorization and SGD, with LLM embeddings to beat the cold-start problem.
+    metrics:
+      - value: "< 1 ms"
+        label: per-user adaptation
+      - value: 0 deps
+        label: pure Python core
+    details:
+      - "Incremental matrix factorization updated by online SGD, so a profile adapts on every interaction."
+      - "Semantic ingestion with Gemini embeddings extrapolates preferences to brand-new items without retraining."
+    stack: [Python, Matrix factorization, Online SGD, Embeddings]
+    link: https://github.com/y-ashaswini/pendulum/blob/main/recommendation_engine.py
+    link_label: View source
+
+  - title: Autonomous Martian Rover Navigation & Vision
+    layer: systems
+    featured: true
+    weight: 40
+    summary: ROS navigation stack for obstacle avoidance and goal-seeking in unstructured, GPS-denied terrain, with YOLOv8 waypoint detection.
+    metrics:
+      - value: GPS-denied
+        label: unstructured terrain
+      - value: YOLOv8
+        label: real-time arrow waypoints
+    details:
+      - "Obstacle detection, avoidance and goal-seeking built as a ROS navigation stack."
+      - "Validated in Gazebo/RViz simulation and in the field."
+    stack: [C++, Python, ROS, Gazebo, RViz, YOLOv8]
+    link: https://github.com/y-ashaswini/bot_ws_2
+    link_label: View source
+
+  - title: Custom Autograd Engine & RL Library
+    layer: intelligence
+    weight: 50
+    summary: A scalar autodiff engine on a dynamic computational graph, used to train a DQN that stabilizes a nonlinear inverted pendulum modelled with Lagrangian mechanics.
+    metrics:
+      - value: From scratch
+        label: no ML framework
+    stack: [Python, Autodiff, DQN, Lagrangian mechanics]
+    link: https://github.com/y-ashaswini/pendulum
+
+  - title: Image Noise Modeling & Classification
+    layer: intelligence
+    weight: 60
+    summary: Pipelines that characterize sensor and visual degradation patterns to make downstream perception more robust.
+    stack: [Python, Computer vision, Signal analysis]
+    link: https://github.com/y-ashaswini
+
+  - title: Pettera Social Platform
+    layer: product
+    weight: 70
+    summary: Architected, built and deployed an end-to-end, scalable social platform during a freelance engagement.
+    stack: [React, Tailwind CSS, Supabase]
+    link: https://pettera.in
+    link_label: Live site
+
+  - title: MysticLabs Learning Platform
+    layer: product
+    weight: 80
+    summary: Customized Moodle deployment with secure authentication synchronized between the web frontend and Firebase.
+    stack: [PHP, React, Firebase, DBeaver]
+
+skills:
+  - group: Languages
+    hint: daily drivers first
+    items: [C++17, Python, C#, Go, Java, TypeScript, SQL, Bash, PHP]
+  - group: GPU & performance
+    hint: where the speed lives
+    items: [CUDA, CUTLASS, cuBLAS, SYCL, Quantized GEMM, Fused kernels, Multi-GPU scheduling, Nsight Compute, CMake, Ninja]
+  - group: AI & ML
+    hint: models that ship
+    items: [Agentic AI, PyTorch, RL / DQN, Custom autograd, LoRA, Soft prompts, Embeddings, YOLOv8, Predictive modelling]
+  - group: Systems
+    hint: the plumbing
+    items: [Distributed systems, Telemetry pipelines, Diagnostics, Operating systems, Networking, Signal analysis]
+  - group: Cloud & data
+    hint: AWS certified ×2
+    items: [AWS Solutions Architect – Associate, AWS Cloud Practitioner, PostgreSQL, MySQL, Firebase, Supabase, Linux / WSL2]
+  - group: Robotics & apps
+    hint: end to end
+    items: [ROS / ROS 2, Gazebo, Sensor fusion, Embedded Linux, .NET / WPF, Spring, React, Next.js, GraphQL, Flask]

@@ -1,0 +1,6 @@
+{{- /* "writing" for the blog, home and 404; "professional" for resume, projects and the rest. */ -}}
+{{- $kind := "professional" -}}
+{{- if or (eq .Section "blog") .IsHome (eq .Kind "404") -}}
+  {{- $kind = "writing" -}}
+{{- end -}}
+{{- return $kind -}}

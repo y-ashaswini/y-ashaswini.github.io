@@ -1,0 +1,15 @@
+{{- $kind := partial "kind.html" . -}}
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div>© {{ now.Year }} {{ site.Params.author }}{{ if eq $kind "writing" }} · written slowly, read slowly{{ end }}</div>
+    <div class="site-footer__right">
+      {{- if eq $kind "professional" }}
+      <span class="status mono"><span class="status__dot" aria-hidden="true"></span>Bengaluru · <time data-clock>IST</time></span>
+      {{- end }}
+      <span class="mono">Hugo + hand-rolled CSS</span>
+      <button class="to-top" type="button" data-to-top>Top {{ partial "icon.html" "arrow-up" }}</button>
+    </div>
+  </div>
+</footer>
+{{- $js := resources.Get "js/site.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>

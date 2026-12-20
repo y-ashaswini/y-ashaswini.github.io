@@ -1,0 +1,22 @@
+{{- /* dict "p" <project> "layers" <id->name dict> "wide" <bool> */ -}}
+{{- $p := .p -}}
+<article class="card project reveal{{ if .wide }} project--featured{{ end }}" data-layer="{{ $p.layer }}">
+  <div class="project__top">
+    <span class="layer-tag">{{ index .layers $p.layer | default $p.layer }}</span>
+    {{- with $p.link }}
+    <a class="project__link" href="{{ . }}" target="_blank" rel="noopener" aria-label="Open {{ $p.title }}">{{ partial "icon.html" "arrow-up-right" }}</a>
+    {{- end }}
+  </div>
+  <h3 class="project__title">{{ $p.title }}</h3>
+  <p class="project__summary">{{ $p.summary | markdownify }}</p>
+  {{- with $p.metrics }}
+  <div class="metrics">
+    {{- range first 2 . }}
+    <div><div class="metric__value">{{ .value }}</div><div class="metric__label">{{ .label }}</div></div>
+    {{- end }}
+  </div>
+  {{- end }}
+  {{- with $p.stack }}
+  <ul class="chip-list">{{ range . }}<li class="chip">{{ . }}</li>{{ end }}</ul>
+  {{- end }}
+</article>

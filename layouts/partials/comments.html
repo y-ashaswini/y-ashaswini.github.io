@@ -9,9 +9,7 @@
 {{- end -}}
 
 {{- if eq $page.Kind "page" -}}
-<br />
-<hr style="border: 0; border-top: 1px solid var(--border); opacity: 0.2;">
-<div class="post-interactions" style="margin-bottom: 20px;">
+<div class="post-interactions">
   <div
     data-lyket-type="like"
     data-lyket-id="{{ $page.File.UniqueID }}"
@@ -19,11 +17,10 @@
     data-lyket-template="twitter"
   ></div>
 </div>
-<script src="https://unpkg.com/@lyket/widget@latest/dist/lyket.js?apiKey=pt_079cc1785368c4aa0029c6a5a4ae6a"></script>
+<script src="https://unpkg.com/@lyket/widget@latest/dist/lyket.js?apiKey=pt_079cc1785368c4aa0029c6a5a4ae6a" defer></script>
 {{- end -}}
 
 <section class="post-comments" id="comments" aria-labelledby="comments-title">
-  <hr class="comments-divider">
   <h3 id="comments-title">Comments</h3>
 
   {{- if $comments -}}
@@ -47,7 +44,7 @@
     <input type="hidden" name="options[redirect]" value="{{ $page.Permalink }}#comments">
     <label for="comment-message-{{ $slug }}">Leave an anonymous comment</label>
     <textarea id="comment-message-{{ $slug }}" name="fields[message]" rows="5" required></textarea>
-    <button type="submit">Post comment</button>
+    <button class="btn btn--primary" type="submit">Post comment</button>
     <p class="comments-note">Comments are anonymous and published after review.</p>
   </form>
   {{- else -}}

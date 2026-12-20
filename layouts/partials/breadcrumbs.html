@@ -1,12 +1,16 @@
+{{- /* Terminal-style path. Blog pages only ever point back into the blog. */ -}}
 {{- if not .IsHome -}}
-<div class="breadcrumbs">
-    {{- if eq .Section "blog" -}}
-        {{- if ne .RelPermalink "/strawberry/blog/" -}}
-            <a href="{{ "/strawberry/blog/" | relURL }}">writing</a>&nbsp;»&nbsp;
-        {{- end -}}
+<nav class="path" aria-label="Breadcrumb">
+  {{- if eq .Section "blog" -}}
+    {{- if ne .RelPermalink "/strawberry/blog/" -}}
+      <a href="{{ "/strawberry/blog/" | relURL }}">~/writing</a><span class="path__sep">/</span>
+      <span class="path__current">{{ .File.ContentBaseName }}</span>
     {{- else -}}
-        <a href="{{ "/" | relURL }}">portfolio</a>&nbsp;»&nbsp;
+      <span class="path__current">~/writing</span>
     {{- end -}}
-    <span class="current-page">{{ .Title | lower }}</span>
-</div>
+  {{- else -}}
+    <a href="{{ "/" | relURL }}">~</a><span class="path__sep">/</span>
+    <span class="path__current">{{ strings.Trim .RelPermalink "/" }}</span>
+  {{- end -}}
+</nav>
 {{- end -}}

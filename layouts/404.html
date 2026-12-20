@@ -1,0 +1,23 @@
+{{- define "main" }}
+<div class="page">
+  <div class="container">
+    <div class="lost">
+      <div>
+        <h1 class="page-title">Page not found.</h1>
+        <p class="page-lede">This page wandered off, or never existed in the first place.</p>
+        {{- partial "wave.html" . }}
+        <div class="terminal" aria-hidden="true">
+          <div class="terminal__bar"><span></span><span></span><span></span><span class="terminal__title">zsh</span></div>
+          <div class="terminal__body">
+            <div class="terminal__line" style="--i:0"><span class="t-prompt">$</span> <span class="t-cmd">cd ./this-page</span></div>
+            <div class="terminal__line t-out" style="--i:1">cd: no such file or directory</div>
+            <div class="terminal__line" style="--i:2"><span class="t-prompt">$</span> <span class="t-cursor"></span></div>
+          </div>
+        </div>
+        <a class="back-link" href="{{ "/strawberry/blog/" | relURL }}">{{ partial "icon.html" "arrow-left" }}Go to the writing archive</a>
+      </div>
+      <div class="lost__code" aria-hidden="true">404</div>
+    </div>
+  </div>
+</div>
+{{- end }}

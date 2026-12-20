@@ -1,0 +1,25 @@
+{{- define "main" }}
+{{- $posts := (where site.RegularPages "Section" "blog").ByDate.Reverse -}}
+<div class="page writing">
+  <div class="container">
+    <section class="home-hero">
+      <h1 class="page-title">Hey, I'm <em>Yashaswini</em>.</h1>
+      <p class="page-lede">{{ site.Params.homeSubtitle }}</p>
+      {{- partial "wave.html" . }}
+      <div class="btn-row">
+        <a class="btn btn--primary" href="{{ "/strawberry/blog/" | relURL }}">Read my writing{{ partial "icon.html" "arrow-right" }}</a>
+      </div>
+    </section>
+
+    {{- with first 3 $posts }}
+    <section class="section" aria-labelledby="recent-title">
+      <div class="eyebrow">Recently</div>
+      <h2 class="section-title" id="recent-title" style="margin-bottom: 1rem">Latest pieces</h2>
+      <ul class="entries">
+        {{- range . }}{{ partial "entry.html" . }}{{ end }}
+      </ul>
+    </section>
+    {{- end }}
+  </div>
+</div>
+{{- end }}
