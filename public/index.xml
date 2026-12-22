@@ -2,17 +2,59 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Yashaswini Shivathaya</title>
-    <link>http://localhost:1313/</link>
+    <link>http://localhost:1314/</link>
     <description>Recent content on Yashaswini Shivathaya</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 13 Aug 2026 01:16:12 +0400</lastBuildDate>
-    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1314/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lorem ipsum dolor sit amet</title>
+      <link>http://localhost:1314/labs/articles/lorem-ipsum-hypothesis/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1314/labs/articles/lorem-ipsum-hypothesis/</guid>
+      <description>&lt;h2 id=&#34;lorem-ipsum&#34;&gt;Lorem ipsum&lt;/h2&gt;
+&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.&lt;/p&gt;
+&lt;figure class=&#34;plate-figure&#34;&gt;
+  &lt;div class=&#34;plate&#34;&gt;&lt;canvas data-plate=&#34;Lorem ipsum dolor sit amet-0&#34; data-family=&#34;harmonograph&#34; aria-hidden=&#34;true&#34;&gt;&lt;/canvas&gt;&lt;/div&gt;&lt;figcaption&gt;&lt;b&gt;Fig. 1&lt;/b&gt;&lt;span&gt;Lorem ipsum dolor sit amet. Placeholder figure.&lt;/span&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2 id=&#34;dolor-sit-amet&#34;&gt;Dolor sit amet&lt;/h2&gt;
+&lt;p&gt;Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Consectetur adipiscing elit</title>
+      <link>http://localhost:1314/labs/articles/consectetur-build-log/</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1314/labs/articles/consectetur-build-log/</guid>
+      <description>&lt;h2 id=&#34;lorem-ipsum&#34;&gt;Lorem ipsum&lt;/h2&gt;
+&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.&lt;/p&gt;
+&lt;figure class=&#34;plate-figure&#34;&gt;
+  &lt;div class=&#34;plate&#34;&gt;&lt;canvas data-plate=&#34;Consectetur adipiscing elit-0&#34; data-family=&#34;flow&#34; aria-hidden=&#34;true&#34;&gt;&lt;/canvas&gt;&lt;/div&gt;&lt;figcaption&gt;&lt;b&gt;Fig. 1&lt;/b&gt;&lt;span&gt;Lorem ipsum dolor sit amet. Placeholder figure.&lt;/span&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2 id=&#34;dolor-sit-amet&#34;&gt;Dolor sit amet&lt;/h2&gt;
+&lt;p&gt;Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sed do eiusmod tempor</title>
+      <link>http://localhost:1314/labs/articles/sed-do-notes/</link>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1314/labs/articles/sed-do-notes/</guid>
+      <description>&lt;h2 id=&#34;lorem-ipsum&#34;&gt;Lorem ipsum&lt;/h2&gt;
+&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.&lt;/p&gt;
+&lt;figure class=&#34;plate-figure&#34;&gt;
+  &lt;div class=&#34;plate&#34;&gt;&lt;canvas data-plate=&#34;Sed do eiusmod tempor-0&#34; data-family=&#34;interference&#34; aria-hidden=&#34;true&#34;&gt;&lt;/canvas&gt;&lt;/div&gt;&lt;figcaption&gt;&lt;b&gt;Fig. 1&lt;/b&gt;&lt;span&gt;Lorem ipsum dolor sit amet. Placeholder figure.&lt;/span&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2 id=&#34;dolor-sit-amet&#34;&gt;Dolor sit amet&lt;/h2&gt;
+&lt;p&gt;Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>God, a finding.</title>
-      <link>http://localhost:1313/strawberry/blog/god-a-finding./</link>
+      <link>http://localhost:1314/strawberry/blog/god-a-finding./</link>
       <pubDate>Thu, 13 Aug 2026 01:16:12 +0400</pubDate>
-      <guid>http://localhost:1313/strawberry/blog/god-a-finding./</guid>
+      <guid>http://localhost:1314/strawberry/blog/god-a-finding./</guid>
       <description>&lt;p&gt;God, a subtle force of nature. A force of nature that wills you forward, wants you to keep living.&lt;br&gt;
 Nothing less! But also&amp;hellip;nothing more.&lt;br&gt;
 Like the trees that want you to live, by virtue of the oxygen that they impart.&lt;br&gt;
@@ -23,9 +65,9 @@ God was never the doer. You were.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Black and White</title>
-      <link>http://localhost:1313/strawberry/blog/black-and-white/</link>
+      <link>http://localhost:1314/strawberry/blog/black-and-white/</link>
       <pubDate>Fri, 31 Jul 2026 00:04:12 +0400</pubDate>
-      <guid>http://localhost:1313/strawberry/blog/black-and-white/</guid>
+      <guid>http://localhost:1314/strawberry/blog/black-and-white/</guid>
       <description>&lt;p&gt;I close my eyes&lt;br&gt;
 The warmth in my chest&lt;br&gt;
 Grows at the thought of you&lt;br&gt;
@@ -53,9 +95,9 @@ Why am I even alive anymore?&lt;/p&gt;</description>
     </item>
     <item>
       <title>Once More</title>
-      <link>http://localhost:1313/strawberry/blog/once-more/</link>
+      <link>http://localhost:1314/strawberry/blog/once-more/</link>
       <pubDate>Wed, 10 Jun 2026 00:00:11 +0400</pubDate>
-      <guid>http://localhost:1313/strawberry/blog/once-more/</guid>
+      <guid>http://localhost:1314/strawberry/blog/once-more/</guid>
       <description>&lt;p&gt;Pain.&lt;br&gt;
 White, blinding pain. it&amp;rsquo;s just pain, that&amp;rsquo;s all I feel.&lt;br&gt;
 Searing white, like I&amp;rsquo;m being burnt alive in a furnace. The same furnace to which he was taken.&lt;br&gt;
@@ -77,9 +119,9 @@ I&amp;rsquo;ve tamed them - they now obey me, and me only. Oh, my lovely little 
     </item>
     <item>
       <title>The True Reason Behind this Blog</title>
-      <link>http://localhost:1313/strawberry/blog/the-true-reason-behind-this-blog/</link>
+      <link>http://localhost:1314/strawberry/blog/the-true-reason-behind-this-blog/</link>
       <pubDate>Sun, 05 Apr 2026 11:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/strawberry/blog/the-true-reason-behind-this-blog/</guid>
+      <guid>http://localhost:1314/strawberry/blog/the-true-reason-behind-this-blog/</guid>
       <description>&lt;p&gt;So, let&amp;rsquo;s address this once and for all.&lt;/p&gt;
 &lt;h4 id=&#34;why-do-i-write&#34;&gt;&lt;em&gt;Why do I write?&lt;/em&gt;&lt;/h4&gt;
 &lt;p&gt;Quite frankly, I’m forced. It’s a gun upon my head, a compulsion.&lt;/p&gt;
@@ -88,16 +130,16 @@ I&amp;rsquo;ve tamed them - they now obey me, and me only. Oh, my lovely little 
     </item>
     <item>
       <title>Again</title>
-      <link>http://localhost:1313/strawberry/blog/again/</link>
+      <link>http://localhost:1314/strawberry/blog/again/</link>
       <pubDate>Sat, 04 Apr 2026 00:00:12 +0400</pubDate>
-      <guid>http://localhost:1313/strawberry/blog/again/</guid>
+      <guid>http://localhost:1314/strawberry/blog/again/</guid>
       <description>&lt;p&gt;Have you ever seen someone for the first time in your life, and felt an odd sense of familiarity? And not just some light feeling- but strong enough to feel it like the force of ripples in the field that holds us together. You’re gawking, and trying to process it, and the other person just stares back at you, slowly growing more concerned as the seconds pass — you&amp;rsquo;ve not felt that, no? Ah.&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Arena</title>
-      <link>http://localhost:1313/strawberry/blog/the-arena/</link>
+      <link>http://localhost:1314/strawberry/blog/the-arena/</link>
       <pubDate>Fri, 24 Oct 2025 00:00:12 +0400</pubDate>
-      <guid>http://localhost:1313/strawberry/blog/the-arena/</guid>
+      <guid>http://localhost:1314/strawberry/blog/the-arena/</guid>
       <description>&lt;p&gt;Elaborate,&lt;br&gt;
 Perfectly beautiful, pristine,&lt;br&gt;
 Larger than anything this human mind can even begin comprehending -&lt;br&gt;
@@ -122,9 +164,9 @@ The interaction begins.&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Judgement</title>
-      <link>http://localhost:1313/strawberry/blog/the-judgement/</link>
+      <link>http://localhost:1314/strawberry/blog/the-judgement/</link>
       <pubDate>Tue, 21 Oct 2025 00:00:45 +0400</pubDate>
-      <guid>http://localhost:1313/strawberry/blog/the-judgement/</guid>
+      <guid>http://localhost:1314/strawberry/blog/the-judgement/</guid>
       <description>&lt;p&gt;&lt;em&gt;&amp;ldquo;I swear, it was true,&lt;/em&gt;&lt;br&gt;
 &lt;em&gt;In that moment, it all felt real.&lt;/em&gt;&lt;br&gt;
 &lt;em&gt;I needed nothing more than her,&lt;/em&gt;&lt;br&gt;
@@ -152,9 +194,9 @@ He&amp;rsquo;s going to be visiting us again.&lt;/p&gt;</description>
     </item>
     <item>
       <title>What Do You See?</title>
-      <link>http://localhost:1313/strawberry/blog/what-do-you-see/</link>
+      <link>http://localhost:1314/strawberry/blog/what-do-you-see/</link>
       <pubDate>Tue, 08 Oct 2024 11:12:08 +0400</pubDate>
-      <guid>http://localhost:1313/strawberry/blog/what-do-you-see/</guid>
+      <guid>http://localhost:1314/strawberry/blog/what-do-you-see/</guid>
       <description>&lt;blockquote&gt;
 &lt;h1 id=&#34;what-do-you-see&#34;&gt;&amp;ldquo;What Do you See?&amp;rdquo;&lt;/h1&gt;
 &lt;/blockquote&gt;
@@ -163,16 +205,16 @@ Listening for patterns, watching your eyes move as you speak, your pauses, your 
     </item>
     <item>
       <title>The Shape of Your Thoughts</title>
-      <link>http://localhost:1313/strawberry/blog/the-shape-of-your-thoughts/</link>
+      <link>http://localhost:1314/strawberry/blog/the-shape-of-your-thoughts/</link>
       <pubDate>Thu, 03 Oct 2024 10:17:12 +0400</pubDate>
-      <guid>http://localhost:1313/strawberry/blog/the-shape-of-your-thoughts/</guid>
+      <guid>http://localhost:1314/strawberry/blog/the-shape-of-your-thoughts/</guid>
       <description>&lt;p&gt;Have you ever sat down cross legged, eyes closed, hands on your lap, and experienced the beautiful &lt;em&gt;sensation&lt;/em&gt; of thinking? Oh how joyful it is, the pleasure of thinking. Tell me, what is this feeling of having thoughts? Have you ever been without thoughts? How do some thoughts bring joy and some anger, some are contemplative and some are mere figments of your imagination; what kind of thought is it that runs at the back of your mind, giving you life, making you, &lt;em&gt;you&lt;/em&gt;?&lt;/p&gt;</description>
     </item>
     <item>
       <title>A Deep Sleep</title>
-      <link>http://localhost:1313/strawberry/blog/a-deep-sleep/</link>
+      <link>http://localhost:1314/strawberry/blog/a-deep-sleep/</link>
       <pubDate>Sun, 03 Mar 2024 01:01:45 +0400</pubDate>
-      <guid>http://localhost:1313/strawberry/blog/a-deep-sleep/</guid>
+      <guid>http://localhost:1314/strawberry/blog/a-deep-sleep/</guid>
       <description>&lt;p&gt;&lt;em&gt;a deep sleep&lt;br&gt;
 your conciousness awakens&lt;br&gt;
 you stay where you are&lt;br&gt;
@@ -199,37 +241,45 @@ reflecting off, onto the ceiling&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Third Perspective</title>
-      <link>http://localhost:1313/strawberry/blog/the-third-perspective/</link>
+      <link>http://localhost:1314/strawberry/blog/the-third-perspective/</link>
       <pubDate>Sun, 23 Jul 2023 11:09:00 +0400</pubDate>
-      <guid>http://localhost:1313/strawberry/blog/the-third-perspective/</guid>
+      <guid>http://localhost:1314/strawberry/blog/the-third-perspective/</guid>
       <description>&lt;h2 id=&#34;the-universe-is-not-only-weirder-than-we-imagine-but-weirder-than-we-can-imagine---einstein&#34;&gt;&lt;em&gt;&amp;ldquo;The universe is not only weirder than we imagine, but weirder than we can imagine.&amp;rdquo; - Einstein&lt;/em&gt;&lt;/h2&gt;
 &lt;h3 id=&#34;our-inherent-humanness&#34;&gt;Our Inherent Humanness&lt;/h3&gt;
 &lt;p&gt;Who &lt;em&gt;are&lt;/em&gt; you, really? Once upon a lovely time, a bunch of cells replicate themselves and coalesce to eventually form a highly coordinated chemical system sustaining a breathing and now successfully living organism called &lt;em&gt;You&lt;/em&gt;. Right. But what makes you &lt;em&gt;alive&lt;/em&gt;? Rather, how and why do we consider ourselves to be alive? I am alive because I have a memory of being alive, right? I can take in some information and use it to make decisions. I have lived through certain experiences that my mind &lt;em&gt;remembers&lt;/em&gt;. And so, I am declared alive.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Resume</title>
-      <link>http://localhost:1313/resume/</link>
+      <title>About</title>
+      <link>http://localhost:1314/labs/about/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/resume/</guid>
+      <guid>http://localhost:1314/labs/about/</guid>
+      <description>&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.&lt;/p&gt;
+&lt;p&gt;Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Resume</title>
+      <link>http://localhost:1314/resume/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1314/resume/</guid>
       <description>&lt;!-- The resume is rendered from data/resume.yaml by layouts/_default/resume.html. --&gt;</description>
     </item>
     <item>
       <title>Scanners</title>
-      <link>http://localhost:1313/secret/scanners/</link>
+      <link>http://localhost:1314/secret/scanners/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/secret/scanners/</guid>
+      <guid>http://localhost:1314/secret/scanners/</guid>
       <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;http://localhost:1313/images/qr/space_qr.png&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;space_qr.png&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://localhost:1313/images/qr/qr_gpu.jpeg&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;qr_gpu.jpeg&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://localhost:1313/images/qr/qr_fde.jpeg&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;qr_fde.jpeg&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;http://localhost:1313/images/qr/qr_f1.jpeg&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;qr_f1.jpeg&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;http://localhost:1314/images/qr/space_qr.png&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;space_qr.png&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;http://localhost:1314/images/qr/qr_gpu.jpeg&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;qr_gpu.jpeg&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;http://localhost:1314/images/qr/qr_fde.jpeg&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;qr_fde.jpeg&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;http://localhost:1314/images/qr/qr_f1.jpeg&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;qr_f1.jpeg&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
     <item>
       <title>Selected Projects</title>
-      <link>http://localhost:1313/projects/</link>
+      <link>http://localhost:1314/projects/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/projects/</guid>
+      <guid>http://localhost:1314/projects/</guid>
       <description>From tensor-core kernels to products people use: GPU computing, systems engineering, machine learning and robotics.</description>
     </item>
   </channel>

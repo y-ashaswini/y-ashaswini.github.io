@@ -1,0 +1,50 @@
+{{- define "main" }}
+{{- $isArticle := eq .CurrentSection.RelPermalink "/labs/articles/" -}}
+<div class="progress" data-progress aria-hidden="true"></div>
+<article class="page">
+  <div class="container">
+    <header class="post__header">
+      <nav class="path" aria-label="Breadcrumb">
+        <a href="{{ "/labs/" | relURL }}">~/labs</a><span class="path__sep">/</span>
+        {{- if $isArticle }}<a href="{{ "/labs/articles/" | relURL }}">articles</a><span class="path__sep">/</span>{{ end }}
+        <span class="path__current">{{ .File.ContentBaseName }}</span>
+      </nav>
+      {{- with .Params.kind }}<div class="eyebrow">{{ . }}</div>{{ end }}
+      <h1 class="page-title">{{ .Title }}</h1>
+      {{- with .Params.lede }}<p class="page-lede">{{ . }}</p>{{ end }}
+      {{- if $isArticle }}
+      <div class="post__meta">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        <span class="dot-sep" aria-hidden="true"></span>
+        <span>{{ .ReadingTime }} min read</span>
+        {{- with .Params.status }}<span class="dot-sep" aria-hidden="true"></span><span class="status-tag">{{ . }}</span>{{ end }}
+      </div>
+      {{- with .Params.links }}
+      <div class="btn-row article-links">
+        {{- range . }}<a class="btn" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}{{ partial "icon.html" "arrow-up-right" }}</a>{{ end }}
+      </div>
+      {{- end }}
+      {{- end }}
+      {{- partial "wave.html" . }}
+    </header>
+
+    <div class="prose" data-article>
+      {{ .Content }}
+    </div>
+
+    {{- if and $isArticle (or .PrevInSection .NextInSection) }}
+    <nav class="post-nav" aria-label="More articles">
+      {{- with .PrevInSection }}
+      <a class="card prev" href="{{ .RelPermalink }}"><span class="post-nav__label">← older</span><span class="post-nav__title">{{ .Title }}</span></a>
+      {{- end }}
+      {{- with .NextInSection }}
+      <a class="card next" href="{{ .RelPermalink }}"><span class="post-nav__label">newer →</span><span class="post-nav__title">{{ .Title }}</span></a>
+      {{- end }}
+    </nav>
+    {{- end }}
+    {{- if $isArticle }}
+    <a class="back-link" href="{{ "/labs/articles/" | relURL }}">{{ partial "icon.html" "arrow-left" }}All articles</a>
+    {{- end }}
+  </div>
+</article>
+{{- end }}

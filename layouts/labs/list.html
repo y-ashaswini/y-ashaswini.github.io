@@ -1,0 +1,36 @@
+{{- define "main" }}
+{{- $articles := (site.GetPage "/labs/articles").RegularPages.ByDate.Reverse -}}
+{{- $isHome := eq .RelPermalink "/labs/" -}}
+<div class="page">
+  <div class="container">
+    <nav class="path" aria-label="Breadcrumb">
+      {{- if $isHome }}<span class="path__current">~/labs</span>
+      {{- else }}<a href="{{ "/labs/" | relURL }}">~/labs</a><span class="path__sep">/</span><span class="path__current">{{ .Title | lower }}</span>{{ end }}
+    </nav>
+    <h1 class="page-title">{{ .Params.heading | default .Title | safeHTML }}</h1>
+    {{- with .Params.lede }}<p class="page-lede">{{ . }}</p>{{ end }}
+    {{- partial "wave.html" . }}
+
+    {{- if $isHome }}
+    <p class="note reveal" style="margin-top: 2.5rem">{{ partial "icon.html" "spark" }}<span>{{ .Params.note | markdownify }}</span></p>
+    {{- end }}
+
+    <section class="section" style="margin-top: 64px" aria-labelledby="articles-title">
+      {{- if $isHome }}
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Articles</div>
+          <h2 class="section-title" id="articles-title">Latest notes</h2>
+        </div>
+        <a class="link" href="{{ "/labs/articles/" | relURL }}">All articles</a>
+      </div>
+      {{- else }}
+      <h2 class="sr-only" id="articles-title">All articles</h2>
+      {{- end }}
+      <ul class="entries">
+        {{- range (cond $isHome (first 3 $articles) $articles) }}{{ partial "labs/entry.html" . }}{{ end }}
+      </ul>
+    </section>
+  </div>
+</div>
+{{- end }}

@@ -1,0 +1,155 @@
+/* ==========================================================================
+   kweenlabs: small additions on top of site.css.
+   Same frame as the resume, with a cooler signal colour and the orbit mark.
+   ========================================================================== */
+
+html[data-theme="dark"] body.labs {
+  --accent: #8ea2ff;
+  --accent-ink: #9fb0ff;
+  --accent-2: #c58cff;
+  --accent-soft: rgba(142, 162, 255, 0.12);
+  --accent-glow: rgba(142, 162, 255, 0.3);
+}
+
+html[data-theme="light"] body.labs {
+  --accent: #4155f0;
+  --accent-ink: #3445d8;
+  --accent-2: #8a4dff;
+  --accent-soft: rgba(65, 85, 240, 0.1);
+  --accent-glow: rgba(65, 85, 240, 0.25);
+}
+
+.labs ::selection {
+  color: #fff;
+}
+
+/* The rotating "eye" next to the name */
+.mark {
+  width: 22px;
+  height: 22px;
+  margin-right: 0.55rem;
+  align-self: center;
+  color: var(--accent);
+}
+
+.mark__orbit {
+  transform-origin: 12px 12px;
+  animation: orbit 12s linear infinite;
+}
+
+@keyframes orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.labs-logo {
+  font-family: var(--font-mono);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Article type (Hypothesis, Build log, Notes...) */
+.kind {
+  display: inline-block;
+  margin-bottom: 0.3rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+
+.labs .entry__title {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 1.2rem;
+  letter-spacing: -0.015em;
+}
+
+.status-tag {
+  padding: 0.05rem 0.5rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+}
+
+.article-links {
+  margin-top: 1.75rem;
+}
+
+/* Generated figures */
+.plate-figure {
+  margin: 2.5em 0;
+}
+
+.plate {
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.plate canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.plate-figure figcaption {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.plate-figure figcaption b {
+  flex: none;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--accent-ink);
+  padding-top: 0.15em;
+}
+
+/* Code tokens (Hugo/Chroma classes) */
+.chroma .k, .chroma .kd, .chroma .kn, .chroma .kc, .chroma .kr { color: var(--accent-ink); }
+.chroma .s, .chroma .s1, .chroma .s2, .chroma .sd { color: #4fbf86; }
+.chroma .c, .chroma .c1, .chroma .cm, .chroma .ch { color: var(--faint); font-style: italic; }
+.chroma .nf, .chroma .nc, .chroma .fm { color: var(--text); font-weight: 600; }
+.chroma .m, .chroma .mi, .chroma .mf, .chroma .nb { color: #e0a43a; }
+.chroma .o, .chroma .p { color: var(--muted); }
+
+/* GitHub, deliberately quiet */
+.quiet-gh {
+  display: grid;
+  place-items: center;
+  color: var(--faint);
+  opacity: 0.6;
+  transition: opacity 200ms ease, color 200ms ease;
+}
+
+.quiet-gh:hover {
+  opacity: 1;
+  color: var(--text);
+}
+
+.quiet-gh svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* Breadcrumb on its own line, so the article type sits under it */
+.labs .post__header .path {
+  display: flex;
+  flex-wrap: wrap;
+}

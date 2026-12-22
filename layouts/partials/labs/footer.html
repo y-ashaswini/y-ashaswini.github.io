@@ -1,0 +1,13 @@
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div>© {{ now.Year }} kweenlabs · a small notebook, still being written</div>
+    <div class="site-footer__right">
+      <button class="to-top" type="button" data-to-top>Top {{ partial "icon.html" "arrow-up" }}</button>
+      <a class="quiet-gh" href="https://github.com/y-ashaswini" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">{{ partial "icon.html" "github" }}</a>
+    </div>
+  </div>
+</footer>
+{{- $js := resources.Get "js/site.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- $labs := resources.Get "js/labs.js" | minify | fingerprint }}
+<script src="{{ $labs.RelPermalink }}" integrity="{{ $labs.Data.Integrity }}" defer></script>

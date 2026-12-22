@@ -1,0 +1,35 @@
+{{- /* kweenlabs shares the main site's stylesheet, but has its own head: no personal name, no author tag. */ -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- $title := "kweenlabs" -}}
+{{- if ne .RelPermalink "/labs/" }}{{ $title = printf "%s · kweenlabs" .Title }}{{ end -}}
+{{- $desc := .Params.lede | default .Description | default "A small notebook of AI experiments." -}}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{- if hugo.IsProduction | not }}
+<meta name="robots" content="noindex, nofollow">
+{{- end }}
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:site_name" content="kweenlabs">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffb020' stroke-width='1.6'%3E%3Crect width='24' height='24' rx='6' fill='%23060912' stroke='none'/%3E%3Ccircle cx='12' cy='12' r='2.8' fill='%23ffb020' stroke='none'/%3E%3Cellipse cx='12' cy='12' rx='9' ry='4' transform='rotate(-30 12 12)'/%3E%3C/svg%3E">
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var stored = null;
+    try { stored = localStorage.getItem("pref-theme"); } catch (e) {}
+    root.setAttribute("data-theme", stored === "light" ? "light" : "dark");
+    if ("IntersectionObserver" in window) root.classList.add("js");
+  })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500;600&display=swap">
+{{- $css := slice (resources.Get "css/site.css") (resources.Get "css/labs.css") | resources.Concat "css/labs-bundle.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

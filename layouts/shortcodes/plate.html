@@ -1,0 +1,5 @@
+{{- /* {{< plate caption="..." family="flow|harmonograph|interference" >}} : a generated figure */ -}}
+<figure class="plate-figure">
+  <div class="plate"><canvas data-plate="{{ .Get "seed" | default (printf "%s-%d" .Page.Title .Ordinal) }}"{{ with .Get "family" }} data-family="{{ . }}"{{ end }} aria-hidden="true"></canvas></div>
+  {{- with .Get "caption" }}<figcaption><b>Fig. {{ add $.Ordinal 1 }}</b><span>{{ . | markdownify }}</span></figcaption>{{ end }}
+</figure>

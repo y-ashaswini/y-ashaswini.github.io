@@ -1,0 +1,11 @@
+<li class="entry">
+  <a href="{{ .RelPermalink }}">
+    <time class="entry__date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 02" }}</time>
+    <div>
+      <span class="kind">{{ .Params.kind | default "Note" }}</span>
+      <h3 class="entry__title">{{ .Title }}</h3>
+      <p class="entry__excerpt">{{ .Params.lede | default (.Summary | plainify | htmlUnescape | truncate 160) }}</p>
+    </div>
+    <span class="entry__time">{{ .ReadingTime }} min {{ partial "icon.html" "arrow-right" }}</span>
+  </a>
+</li>

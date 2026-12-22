@@ -6,6 +6,9 @@ theme = "PaperMod"
 disableKinds = ["taxonomy", "term"]
 
 [markup]
+  # Code is coloured by each stylesheet (see .chroma in assets/css), not inline styles.
+  [markup.highlight]
+    noClasses = false
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
@@ -54,7 +57,24 @@ disableKinds = ["taxonomy", "term"]
     url = "/strawberry/blog/"
     weight = 20
 
+# The resume is the only page that links into kweenlabs.
+[[menu.resume]]
+    name = "Labs"
+    url = "/labs/"
+    weight = 30
+
 [[menu.writing]]
     name = "Archive"
     url = "/strawberry/blog/"
     weight = 10
+
+# kweenlabs (/labs/) has its own menu and never links to the rest of the site.
+[[menu.labs]]
+    name = "Articles"
+    url = "/labs/articles/"
+    weight = 10
+
+[[menu.labs]]
+    name = "About"
+    url = "/labs/about/"
+    weight = 20
